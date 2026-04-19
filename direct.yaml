@@ -1,0 +1,6 @@
+payload:
+  - DOMAIN,ipv4.icanhazip.com
+  - DOMAIN-SUFFIX,longersausage.com
+  - DOMAIN-SUFFIX,nanoda.work
+  - PROCESS-NAME-REGEX,MuMu*
+  - PROCESS-NAME,com.bilibili.azurlane
